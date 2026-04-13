@@ -305,3 +305,10 @@ This project was built for the **Google Cloud PromptWars / Hack2Skill** challeng
 - Logical decision making based on user context.
 - Practical and real-world usability for stadium events.
 - Meaningful integration of Google services (Cloud Run, Gemini, optionally Firestore/Firebase).
+---
+
+## Google Services Used
+
+- **Google Cloud Run** – hosts both frontend and backend as containerized services.
+- **Google Gemini API** – powers explainable AI summaries and recommendations when configured.
+- **Firebase / Firestore** – supports real-time venue state and synchronization in the demo architecture.

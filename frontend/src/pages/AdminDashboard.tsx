@@ -1,22 +1,18 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { 
   BarChart3, 
   Users, 
   AlertCircle, 
-  ShieldCheck, 
-  Map as MapIcon, 
   Activity, 
   Bell, 
   BrainCircuit,
   TrendingUp,
   Settings,
-  ChevronRight,
-  Zap,
   LayoutGrid
 } from 'lucide-react';
 import { venueService } from '../services/venueService';
 import StatCard from '../components/StatCard';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 const AdminDashboard = () => {
   const [data, setData] = useState<any>(null);

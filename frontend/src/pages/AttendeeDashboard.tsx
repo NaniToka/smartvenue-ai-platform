@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   MapPin, 
@@ -11,8 +11,7 @@ import {
   Send,
   X,
   Zap,
-  Sparkles,
-  Info
+  Sparkles
 } from 'lucide-react';
 import { venueService } from '../services/venueService';
 

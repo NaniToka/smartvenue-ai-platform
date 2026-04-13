@@ -1,6 +1,5 @@
-import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowRight, Shield, Zap, Map, Users, BarChart3, Globe, Sparkles } from 'lucide-react';
+import { ArrowRight, Shield, Zap, Map, Globe, Sparkles } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const LandingPage = () => {
