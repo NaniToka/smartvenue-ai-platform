@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5001:8080"
+    environment:
+      - PORT=8080
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - FIREBASE_SERVICE_ACCOUNT=${FIREBASE_SERVICE_ACCOUNT}
+    env_file:
+      - .env
+    networks:
+      - smartvenue-network
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:8080"
+    environment:
+      - VITE_API_URL=http://localhost:5001/api
+    networks:
+      - smartvenue-network
+
+networks:
+  smartvenue-network:
+    driver: bridge
